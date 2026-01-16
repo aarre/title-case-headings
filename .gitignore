@@ -2,6 +2,9 @@
 # IDE settings
 .idea/
 
+# Sley
+.sley/
+
 # Python bytecode and caches
 __pycache__/
 *.py[cod]
