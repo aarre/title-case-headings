@@ -16,6 +16,11 @@ character-by-character, preserving tracked changes and avoiding wholesale text
 replacements. It includes special handling for acronyms, abbreviations, species
 names, and proper nouns.
 
+## Note
+
+Because this code uses VBA macros and the Microsoft Word API, it only works on
+Microsoft Windows.
+
 ## Features
 
 - Processes only paragraphs styled as headings (ignores outline levels)
