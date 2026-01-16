@@ -1,7 +1,7 @@
 # Title Case Headings
 
-A Microsoft Word VBA macro and a Python automation script that convert all
-document headings to title case according to the Chicago Manual of Style
+This repo contains a Microsoft Word VBA macro and a Python automation script that
+convert all document headings to title case according to the Chicago Manual of Style
 (CMOS) rule 8.160.
 
 ## Description

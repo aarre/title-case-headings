@@ -1,0 +1,46 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.pytype/
+.pyre/
+.coverage
+coverage.xml
+htmlcov/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+.eggs/
+*.egg
+*.whl
+
+# Virtual environments (uv uses .venv by default)
+.venv/
+venv/
+env/
+ENV/
+
+# Other uv stuff
+uv.lock
+
+# Editor/OS temp files
+*~
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Office temp files
+~$*.docx
+~$*.docm
+~$*.xlsx
+~$*.xlsm
+
+# Misc backups/logs
+*.bak
+*.log
