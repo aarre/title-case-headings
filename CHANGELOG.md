@@ -1,3 +1,9 @@
+## 1.0.8 (2026-01-16)
+
+### Documentation
+
+- **changelog**: update changelog
+
 ## 1.0.7 (2026-01-16)
 
 ### Build
